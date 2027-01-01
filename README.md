@@ -4,15 +4,17 @@ Aplikasi katalog menu kantin berbasis React yang terhubung ke API **Kantinku**.
 # KantinKu — Aplikasi React dengan Integrasi API
 
 https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white
+
 https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white
+
 https://img.shields.io/badge/License-MIT-green
 
 **KantinKu** adalah aplikasi web katalog dan pemesanan menu kantin kampus yang dibangun ulang menggunakan **React + Vite**, terintegrasi dengan API publik (**DummyJSON Recipes**) untuk permintaan `GET` dan `POST`, serta dilengkapi penanganan lengkap untuk **4 keadaan data** (`memuat`, `berhasil`, `kosong`, dan `galat`).
 
 ## Demo Live
 
-- **URL Aplikasi (Vercel):** https://tugas3-kantinku-api.vercel.app *(sesuaikan dengan URL Vercel milikmu)*
-- **Repositori GitHub:** https://github.com/AgungHikmantara/tugas3-kantinku-api
+- URL Aplikasi (Vercel): https://tugas3-kantinku-api.vercel.app 
+- Repositori GitHub: https://github.com/AgungHikmantara/tugas3-kantinku-api
 
 ## Pratinjau / Tangkapan Layar
 
