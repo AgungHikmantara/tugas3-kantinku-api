@@ -3,9 +3,9 @@
 Aplikasi katalog menu kantin berbasis React yang terhubung ke API **Kantinku**.
 # KantinKu — Aplikasi React dengan Integrasi API
 
-[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white]
-[https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white]
-[https://img.shields.io/badge/License-MIT-green]
+https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white
+https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white
+https://img.shields.io/badge/License-MIT-green
 
 **KantinKu** adalah aplikasi web katalog dan pemesanan menu kantin kampus yang dibangun ulang menggunakan **React + Vite**, terintegrasi dengan API publik (**DummyJSON Recipes**) untuk permintaan `GET` dan `POST`, serta dilengkapi penanganan lengkap untuk **4 keadaan data** (`memuat`, `berhasil`, `kosong`, dan `galat`).
 
@@ -46,6 +46,27 @@ Tampilan aplikasi telah diuji pada ukuran layar `360px` (ponsel), `768px` (table
 | `GET` | `https://dummyjson.com/recipes?limit=12` | Mengambil daftar 12 menu makanan dari API |
 | `POST` | `https://dummyjson.com/recipes/add` | Mengirim data usulan menu baru ke API |
 
+Instalasi & Cara Menjalankan
+Prasyarat
+Node.js versi 18 atau lebih baru (disarankan versi LTS)
+npm (terpasang otomatis bersama Node.js)
+
+Langkah Menjalankan di Lokal
+# 1. Clone repositori
+git clone [https://github.com/AgungHikmantara/tugas3-kantinku-api.git](https://github.com/AgungHikmantara/tugas3-kantinku-api.git)
+cd tugas3-kantinku-api
+
+# 2. Pasang dependensi sesuai lockfile
+npm ci
+
+# 3. Jalankan server pengembangan
+npm run dev
+
+Tim & Kontribusi (Kelompok Naga Bonar)
+Nama & NIMPeran & Kontribusi
+Agung Hikmantara (1002250045)Setup repo & Vite + React, src/services/api.js, src/App.jsx, src/components/OrderForm.jsx, package-lock.json, dan deploy VercelDira 
+Fajar Maulana (1002250036)Komponen Navbar, SearchFilter, StateFeedback, MenuCard, Footer, styling responsif src/index.css, dan dokumentasi README.md
+
 ## Struktur Proyek
 
 ```text
@@ -69,23 +90,3 @@ Tampilan aplikasi telah diuji pada ukuran layar `360px` (ponsel), `768px` (table
         ├── OrderForm.jsx
         └── Footer.jsx
 
-## Tim Pengembang
-
-| Nama | Peran / Bagian |
-| :--- | :--- |
-| Agung Hikmantara | Setup Repo, Integrasi API & Deployment Vercel |
-| Fajar | UI Components, Styling (`src/index.css`), & Dokumentasi |
-
-## File yang Dikelola (Bagian Fajar)
-- `README.md`
-- `src/index.css`
-- `src/components/Navbar.jsx`
-- `src/components/SearchFilter.jsx`
-- `src/components/StateFeedback.jsx`
-- `src/components/MenuCard.jsx`
-- `src/components/Footer.jsx`
-
-## Menjalankan Proyek
-```bash
-npm install
-npm run dev
