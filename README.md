@@ -64,21 +64,21 @@ npm ci
 # 3. Jalankan server pengembangan
 npm run dev
 
-Build Produksi
-
+# Build Produksi
 npm run build
-
 npm run preview
 
 
 
-Tim & Kontribusi (Kelompok Naga Bonar)
+# Tim & Kontribusi (Kelompok Naga Bonar)
 
 Nama & NIMPeran & Kontribusi
 
-Agung Hikmantara (1002250045)Setup repo & Vite + React, src/services/api.js, src/App.jsx, src/components/OrderForm.jsx, package-lock.json, dan deploy Vercel 
+Agung Hikmantara (1002250045)
+Setup repo & Vite + React, src/services/api.js, src/App.jsx, src/components/OrderForm.jsx, package-lock.json, dan deploy Vercel 
 
-Dira Fajar Maulana (1002250036)Komponen Navbar, SearchFilter, StateFeedback, MenuCard, Footer, styling responsif src/index.css, dan dokumentasi README.md
+Dira Fajar Maulana (1002250036)
+Komponen Navbar, SearchFilter, StateFeedback, MenuCard, Footer, styling responsif src/index.css, dan dokumentasi README.md
 
 ## Struktur Proyek
 
