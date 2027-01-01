@@ -1,7 +1,9 @@
 # KantinKu — Aplikasi React dengan Integrasi API
 
 [https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white]
+
 [https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white]
+
 [https://img.shields.io/badge/License-MIT-green]
 
 ## Deskripsi
@@ -60,9 +62,16 @@ Aplikasi telah diuji pada lebar layar `360px` (ponsel), `768px` (tablet), dan `1
 
 ### Langkah Instalasi
 
-git clone [https://github.com/AgungHikmantara/tugas3-kantinku-api.git](https://github.com/AgungHikmantara/tugas3-kantinku-api.git)
+git clone 
+
+[https://github.com/AgungHikmantara/tugas3-kantinku-api.git]
+
+(https://github.com/AgungHikmantara/tugas3-kantinku-api.git)
+
 cd tugas3-kantinku-api
+
 npm ci
+
 npm run dev
 
 
@@ -71,14 +80,29 @@ Buka alamat lokal yang muncul di terminal (biasanya http://localhost:5173/).
 # Build Produksi
 
 npm run build
+
 npm run preview
 
 # Konfigurasi & Environment Variable
 
-Proyek ini menggunakan API publik DummyJSON yang tidak memerlukan API key maupun file .env. Jika di kemudian hari ingin memakai endpoint custom, sesuaikan variabel BASE_URL pada src/services/api.js.PenggunaanBuka halaman utama untuk melihat daftar menu yang dimuat otomatis melalui GET.Gunakan kolom pencarian dan tombol kategori untuk memfilter menu.Klik Tambah ke Keranjang untuk menambah jumlah pesanan di header, atau Reset untuk mengosongkan.Isi formulir Usulkan Menu Baru dan klik Kirim Usulan Menu untuk menguji aksi POST.Dokumentasi APIMethodEndpointDeskripsiGEThttps://dummyjson.com/recipes?limit=12Mengambil 12 data menu makanan dari APIPOSThttps://dummyjson.com/recipes/add
+Proyek ini menggunakan API publik DummyJSON yang tidak memerlukan API key maupun file .env. Jika di kemudian hari ingin memakai endpoint custom, sesuaikan variabel BASE_URL pada src/services/api.js.
 
-Mengirim usulan menu baru ke APIStruktur Proyek.
+Penggunaan
+Buka halaman utama untuk melihat daftar menu yang dimuat otomatis melalui GET.
+Gunakan kolom pencarian dan tombol kategori untuk memfilter menu.
+Klik Tambah ke Keranjang untuk menambah jumlah pesanan di header, atau Reset untuk mengosongkan.Isi formulir Usulkan Menu Baru dan klik Kirim Usulan Menu untuk menguji aksi POST.
 
+# Dokumentasi API
+
+Method         Endpoint                                         Deskripsi 
+
+GET       https://dummyjson.com/recipes?limit=12         Mengambil 12 data menu makanan dari API 
+
+POST      https://dummyjson.com/recipes/add              Mengirim usulan menu baru ke API
+
+# Struktur Proyek.
+
+.
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -98,18 +122,26 @@ Mengirim usulan menu baru ke APIStruktur Proyek.
         ├── OrderForm.jsx
         └── Footer.jsx
 
-PengujianMemuat (loading): muncul animasi spinner dan teks memuat saat pertama dibuka atau klik Muat Ulang API.
+# Pengujian
+Memuat (loading): muncul animasi spinner dan teks memuat saat pertama dibuka atau klik Muat Ulang API.
+
 Kosong (empty): ketik kata kunci yang tidak ada (mis. zzzzz) untuk memunculkan pesan kosong dan tombol Reset Filter.
+
 Galat (error): aktifkan mode Offline di DevTools lalu klik Muat Ulang API untuk melihat pesan role="alert" dan tombol Coba Lagi.
+
 Responsif: teruji pada 360px, 768px, 1280px, dan zoom 200%.
 
 
 # Kontribusi & Tim Kelompok Naga Bonar:
 Nama & NIMPeran & Kontribusi
 
-Agung Hikmantara (1002250045)Setup repo & Vite + React, src/services/api.js, src/App.jsx, src/components/OrderForm.jsx, package-lock.json, dan deploy Vercel
+Agung Hikmantara (1002250045)
 
-Dira Fajar Maulana (1002250036)Komponen Navbar, SearchFilter, StateFeedback, MenuCard, Footer, styling responsif src/index.css, dan dokumentasi README.md
+Setup repo & Vite + React, src/services/api.js, src/App.jsx, src/components/OrderForm.jsx, package-lock.json, dan deploy Vercel
+
+Dira Fajar Maulana (1002250036)
+
+Komponen Navbar, SearchFilter, StateFeedback, MenuCard, Footer, styling responsif src/index.css, dan dokumentasi README.md
 
 # Lisensi
 
