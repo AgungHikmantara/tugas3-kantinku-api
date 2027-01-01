@@ -1,88 +1,84 @@
-# Tugas 3 — Kantinku API (Frontend)
-
-Aplikasi katalog menu kantin berbasis React yang terhubung ke API **Kantinku**.
 # KantinKu — Aplikasi React dengan Integrasi API
 
-https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white
+[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white]
+[https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white]
+[https://img.shields.io/badge/License-MIT-green]
 
-https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white
+## Deskripsi
 
-https://img.shields.io/badge/License-MIT-green
+**KantinKu** adalah aplikasi web katalog dan pemesanan menu kantin kampus yang dibangun menggunakan **React + Vite**, terintegrasi dengan API publik (**DummyJSON Recipes**) untuk aksi `GET` dan `POST`, serta menangani **4 keadaan data** (`memuat`, `berhasil`, `kosong`, dan `galat`).
 
-**KantinKu** adalah aplikasi web katalog dan pemesanan menu kantin kampus yang dibangun ulang menggunakan **React + Vite**, terintegrasi dengan API publik (**DummyJSON Recipes**) untuk permintaan `GET` dan `POST`, serta dilengkapi penanganan lengkap untuk **4 keadaan data** (`memuat`, `berhasil`, `kosong`, dan `galat`).
+## Daftar Isi
 
-## Demo Live
+- [Demo](#demo)
+- [Tangkapan Layar](#tangkapan-layar)
+- [Fitur Utama](#fitur-utama)
+- [Teknologi](#teknologi)
+- [Instalasi](#instalasi)
+- [Konfigurasi & Environment Variable](#konfigurasi--environment-variable)
+- [Penggunaan](#penggunaan)
+- [Dokumentasi API](#dokumentasi-api)
+- [Struktur Proyek](#struktur-proyek)
+- [Pengujian](#pengujian)
+- [Kontribusi & Tim](#kontribusi--tim)
+- [Lisensi](#lisensi)
 
-- URL Aplikasi (Vercel): https://tugas3-kantinku-api.vercel.app 
-- Repositori GitHub: https://github.com/AgungHikmantara/tugas3-kantinku-api
+## Demo
 
-## Pratinjau / Tangkapan Layar
+- **Live Demo (Vercel):** [https://tugas3-kantinku-api.vercel.app](https://tugas3-kantinku-api.vercel.app)
+- **Repositori GitHub:** [https://github.com/AgungHikmantara/tugas3-kantinku-api](https://github.com/AgungHikmantara/tugas3-kantinku-api)
 
-Tampilan aplikasi telah diuji pada ukuran layar `360px` (ponsel), `768px` (tablet), dan `1280px` (desktop) tanpa gulir horizontal.
+## Tangkapan Layar
+
+[https://dummyjson.com/image/800x400/eef2f6/18202c?text=KantinKu+-+React+Vite+API]
+
+Aplikasi telah diuji pada lebar layar `360px` (ponsel), `768px` (tablet), dan `1280px` (desktop) tanpa gulir horizontal.
 
 ## Fitur Utama
 
-- **Integrasi API `GET`**: mengambil daftar menu makanan lengkap dengan gambar, kategori masakan, rating, dan estimasi waktu saji.
-- **Integrasi API `POST`**: formulir **Usulkan Menu Baru** mengirim data menu ke API dan langsung menampilkannya di katalog.
-- **Penanganan 4 Keadaan Data**:
-  - **Memuat (`loading`)**: animasi *spinner* dan teks status saat memuat data.
-  - **Berhasil (`success`)**: tampilan grid kartu menu responsif.
-  - **Kosong (`empty`)**: pesan informatif dan tombol **Reset Filter** saat pencarian tidak menemukan hasil.
-  - **Galat (`error`)**: kotak peringatan `role="alert"` dan tombol **Coba Lagi** saat jaringan atau server gagal.
-- **Pencarian & Filter Kategori**: menyaring menu secara *real-time* berdasarkan nama maupun kategori.
-- **Keranjang Interaktif**: penghitung item di header dan tombol **Reset**.
-- **Desain Responsif & Aksesibel**: mendukung keyboard, atribut ARIA (`role="alert"`, `role="status"`), dan target sentuh tombol minimal `44px`.
+- **Integrasi API `GET`**: mengambil daftar menu lengkap dengan gambar, kategori masakan, rating, dan estimasi waktu saji.
+- **Integrasi API `POST`**: formulir **Usulkan Menu Baru** mengirim data ke API dan langsung menambahkannya ke katalog.
+- **4 Keadaan Data**: memuat (`loading`), berhasil (`success`), kosong (`empty`), dan galat (`error` dengan `role="alert"`).
+- **Pencarian & Filter Kategori**: menyaring menu secara *real-time* berdasarkan kata kunci maupun jenis masakan.
+- **Keranjang Belanja**: penghitung item otomatis di navbar dan tombol **Reset**.
+- **Desain Responsif & Aksesibel**: mendukung target sentuh minimal `44px`, fokus keyboard, dan atribut ARIA.
 
-## Teknologi yang Digunakan
+## Teknologi
 
-- **React 19** — pustaka antarmuka berbasis komponen
-- **Vite 6** — bundler dan server pengembangan cepat
-- **CSS3** — Custom Properties, Grid, Flexbox, dan Media Queries
-- **Fetch API** — komunikasi HTTP `GET` dan `POST`
-- **Vercel** — deployment produksi
+- React 19
+- Vite 6
+- CSS3 (Custom Properties, Grid, Flexbox, Media Queries)
+- Fetch API (DummyJSON Recipes API)
+- Vercel (Hosting & Deployment)
 
-## Dokumentasi API
+## Instalasi
 
-| Method | Endpoint | Fungsi |
-| --- | --- | --- |
-| `GET` | `https://dummyjson.com/recipes?limit=12` | Mengambil daftar 12 menu makanan dari API |
-| `POST` | `https://dummyjson.com/recipes/add` | Mengirim data usulan menu baru ke API |
+### Prasyarat
 
-Instalasi & Cara Menjalankan
-Prasyarat
-Node.js versi 18 atau lebih baru (disarankan versi LTS)
-npm (terpasang otomatis bersama Node.js)
+- Node.js >= 18 (disarankan versi LTS)
+- npm (terpasang otomatis bersama Node.js)
 
-Langkah Menjalankan di Lokal
-# 1. Clone repositori
+### Langkah Instalasi
+
 git clone [https://github.com/AgungHikmantara/tugas3-kantinku-api.git](https://github.com/AgungHikmantara/tugas3-kantinku-api.git)
 cd tugas3-kantinku-api
-
-# 2. Pasang dependensi sesuai lockfile
 npm ci
-
-# 3. Jalankan server pengembangan
 npm run dev
 
+
+Buka alamat lokal yang muncul di terminal (biasanya http://localhost:5173/).
+
 # Build Produksi
+
 npm run build
 npm run preview
 
+# Konfigurasi & Environment Variable
 
+Proyek ini menggunakan API publik DummyJSON yang tidak memerlukan API key maupun file .env. Jika di kemudian hari ingin memakai endpoint custom, sesuaikan variabel BASE_URL pada src/services/api.js.PenggunaanBuka halaman utama untuk melihat daftar menu yang dimuat otomatis melalui GET.Gunakan kolom pencarian dan tombol kategori untuk memfilter menu.Klik Tambah ke Keranjang untuk menambah jumlah pesanan di header, atau Reset untuk mengosongkan.Isi formulir Usulkan Menu Baru dan klik Kirim Usulan Menu untuk menguji aksi POST.Dokumentasi APIMethodEndpointDeskripsiGEThttps://dummyjson.com/recipes?limit=12Mengambil 12 data menu makanan dari APIPOSThttps://dummyjson.com/recipes/add
 
-# Tim & Kontribusi (Kelompok Naga Bonar)
+Mengirim usulan menu baru ke APIStruktur Proyek.
 
-Nama & NIMPeran & Kontribusi
-
-Agung Hikmantara (1002250045)
-Setup repo & Vite + React, src/services/api.js, src/App.jsx, src/components/OrderForm.jsx, package-lock.json, dan deploy Vercel 
-
-Dira Fajar Maulana (1002250036)
-Komponen Navbar, SearchFilter, StateFeedback, MenuCard, Footer, styling responsif src/index.css, dan dokumentasi README.md
-
-## Struktur Proyek
-
-```text
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -102,3 +98,19 @@ Komponen Navbar, SearchFilter, StateFeedback, MenuCard, Footer, styling responsi
         ├── OrderForm.jsx
         └── Footer.jsx
 
+PengujianMemuat (loading): muncul animasi spinner dan teks memuat saat pertama dibuka atau klik Muat Ulang API.
+Kosong (empty): ketik kata kunci yang tidak ada (mis. zzzzz) untuk memunculkan pesan kosong dan tombol Reset Filter.
+Galat (error): aktifkan mode Offline di DevTools lalu klik Muat Ulang API untuk melihat pesan role="alert" dan tombol Coba Lagi.
+Responsif: teruji pada 360px, 768px, 1280px, dan zoom 200%.
+
+
+# Kontribusi & Tim Kelompok Naga Bonar:
+Nama & NIMPeran & Kontribusi
+
+Agung Hikmantara (1002250045)Setup repo & Vite + React, src/services/api.js, src/App.jsx, src/components/OrderForm.jsx, package-lock.json, dan deploy Vercel
+
+Dira Fajar Maulana (1002250036)Komponen Navbar, SearchFilter, StateFeedback, MenuCard, Footer, styling responsif src/index.css, dan dokumentasi README.md
+
+# Lisensi
+
+Didistribusikan di bawah lisensi MIT. Dibuat untuk keperluan Tugas 3 — Aplikasi React dengan Integrasi API.
