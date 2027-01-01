@@ -5,19 +5,22 @@ function OrderForm({ onCreateMenu }) {
   const [cuisine, setCuisine] = useState("Indonesian");
   const [prepTimeMinutes, setPrepTimeMinutes] = useState("15");
   const [submitting, setSubmitting] = useState(false);
-  const [feedback, setFeedback] = useState({ type: "", text: "" });
+  const [errorText, setErrorText] = useState("");
+  const [successText, setSuccessText] = useState("");
 
   async function handleSubmit(event) {
     event.preventDefault();
     const trimmedName = name.trim();
 
     if (trimmedName.length < 3) {
-      setFeedback({ type: "error", text: "Nama menu minimal 3 karakter." });
+      setSuccessText("");
+      setErrorText("Nama menu minimal 3 karakter.");
       return;
     }
 
     setSubmitting(true);
-    setFeedback({ type: "", text: "" });
+    setErrorText("");
+    setSuccessText("");
 
     try {
       const created = await onCreateMenu({
@@ -29,15 +32,11 @@ function OrderForm({ onCreateMenu }) {
 
       setName("");
       setPrepTimeMinutes("15");
-      setFeedback({
-        type: "success",
-        text: `Berhasil dikirim (POST)! "${created.name}" ditambahkan ke katalog dengan ID #${created.id}.`,
-      });
+      setSuccessText(
+        `Berhasil dikirim (POST)! "${created.name}" ditambahkan ke katalog dengan ID #${created.id}.`
+      );
     } catch (error) {
-      setFeedback({
-        type: "error",
-        text: error.message || "Gagal mengirim usulan menu ke API.",
-      });
+      setErrorText(error.message || "Gagal mengirim usulan menu ke API.");
     } finally {
       setSubmitting(false);
     }
@@ -98,12 +97,15 @@ function OrderForm({ onCreateMenu }) {
             {submitting ? "Mengirim ke API..." : "Kirim Usulan Menu"}
           </button>
 
-          {feedback.text && (
-            <p
-              className={`form-feedback ${feedback.type === "error" ? "is-error" : "is-success"}`}
-              role={feedback.type === "error" ? "alert" : "status"}
-            >
-              {feedback.text}
+          {errorText && (
+            <p className="form-feedback is-error" role="alert">
+              {errorText}
+            </p>
+          )}
+
+          {successText && (
+            <p className="form-feedback is-success" role="status">
+              {successText}
             </p>
           )}
         </form>
